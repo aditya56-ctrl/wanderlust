@@ -4,6 +4,8 @@ Wanderlust is a full-stack web application that allows users to explore, create,
 
 The project is built using Node.js, Express.js, MongoDB, and EJS, with Cloudinary integration for image storage.
 
+Live URL: https://wanderlust-u7hv.onrender.com/listings
+
 ## ✨ Features
 
 - **User Authentication:** Secure user registration and login functionality.
