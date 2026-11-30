@@ -98,7 +98,7 @@ Through this project, I gained practical experience in:
 
 B.Tech – Computer Science and Engineering
 
-- GitHub: [Your GitHub Profile](https://github.com/aditya56-ctr)
+- GitHub: [Your GitHub Profile](https://github.com/aditya56-ctrl)
 - LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/aditya-mahajan-73a257302)
 
 ---
